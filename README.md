@@ -2,15 +2,31 @@
 
 A new Flutter project.
 
-## Getting Started
+## Deploying
 
-This project is a starting point for a Flutter application.
+flutter clean
+flutter pub get
 
-A few resources to get you started if this is your first Flutter project:
+flutter build web --base-href /crypto_calc_output/ --release
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+cd build/web
+git init
+git add .
+git commit -m "Deploy 1"
+git branch -M main
+git remote add origin https://github.com/PPross/crypto_calc_output.git
+git push -u origin main
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+When Deploying a Second time
+flutter clean --> in build/web?
+flutter pub get --> im main also cd ../..
+
+flutter build web --base-href /crypto_calc_output/ --release
+
+cd build/web
+git init
+git add .
+git commit -m "Deploy 2"
+git branch -M main
+git remote add origin https://github.com/PPross/crypto_calc_output.git
+git push -u --force origin main
