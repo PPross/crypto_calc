@@ -1,6 +1,6 @@
 # crypto_calc
 
-A new Flutter project.
+This repository contains the development and not the deployment code
 
 ## Deploying
 
