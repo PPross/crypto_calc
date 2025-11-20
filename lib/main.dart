@@ -1,3 +1,4 @@
+import 'package:crypto_calc/Pages/impressum.dart';
 import 'package:flutter/material.dart'; // Hier wird das Paket flutter mit den widgets importiert
 import 'package:crypto_calc/Pages/manual_calc.dart';
 import 'package:crypto_calc/Pages/home_page.dart';
@@ -22,6 +23,7 @@ class MyApp extends StatelessWidget {
       routes: {
         '/home_page': (context) => HomePage(),
         '/manual_calc': (context) => ManualCalc(),
+        '/impressum': (context) => MyImpressum(),
       },
     ); //
   }

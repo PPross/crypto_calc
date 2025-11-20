@@ -7,11 +7,10 @@ class HomePage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      //Scaffold ist wie eine leere Leinwand auf der man in Flutter dinge anzeigen kann, ohne geht nicht.
-      backgroundColor: Color.fromARGB(255, 160, 201, 165),
-      body: SafeArea(
-        child: Column(
-          children: [
+        //Scaffold ist wie eine leere Leinwand auf der man in Flutter dinge anzeigen kann, ohne geht nicht.
+        backgroundColor: Color.fromARGB(255, 160, 201, 165),
+        body: SafeArea(
+          child: Column(children: [
             SizedBox(height: 100),
             Row(
               mainAxisAlignment: MainAxisAlignment.center,
@@ -57,9 +56,11 @@ class HomePage extends StatelessWidget {
                 event: () => Navigator.pushNamed(context, '/solana_calc'),
               ),
             ),
-          ],
+          ]),
         ),
-      ),
-    );
+        floatingActionButton: FloatingActionButton.extended(
+            onPressed: () => Navigator.pushNamed(context, '/impressum'),
+            backgroundColor: Color.fromARGB(255, 255, 255, 255),
+            label: const Text("Impressum")));
   }
 }
