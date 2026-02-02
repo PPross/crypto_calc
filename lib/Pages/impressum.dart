@@ -12,10 +12,15 @@ class MyImpressum extends StatelessWidget {
       body: SafeArea(
         child: Column(
           children: [
-            SizedBox(height: 100),
-            Container(
-              alignment: Alignment.center,
-              child: Text("Impressum"),
+            Text(
+              "Welcome to my private used webApp",
+            ),
+            SizedBox(height: 10),
+            Text(
+              "This webApp is only used for private purposes.",
+            ),
+            Text(
+              "If you have any questions, please reach out to Patrck Pross under the following Mail: pross.patrick@gmail.com.",
             )
           ],
         ),
